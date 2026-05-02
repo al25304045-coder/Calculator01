@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <input type="text" id="display" placeholder="Enter Your Number" disabled />
+        <div class="buttons">
+            <button onclick="clearDisplay()">AC</button>
+            <button onclick="backSpace()">Del</button>
+            <button onclick="showNumber('%')">%</button>
+            <button class="orange" onclick="showNumber('/')">/</button>
+            <button onclick="showNumber(7)">7</button>
+            <button onclick="showNumber(8)">8</button>
+            <button onclick="showNumber(9)">9</button>
+            <button class="orange" onclick="showNumber('*')">x</button>
+            <button onclick="showNumber(4)">4</button>
+            <button onclick="showNumber(5)">5</button>
+            <button onclick="showNumber(6)">6</button>
+            <button class="orange" onclick="showNumber('-')">-</button>
+            <button onclick="showNumber(1)">1</button>
+            <button onclick="showNumber(2)">2</button>
+            <button onclick="showNumber(3)">3</button>
+            <button class="orange" onclick="showNumber('+')">+</button>
+            <button id="zero" onclick="showNumber(0)">0</button>
+            <button onclick="showNumber('.')">.</button>
+            <button class="orange" onclick="calculate()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
